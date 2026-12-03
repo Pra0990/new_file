@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "hi welcome"
+echo "i am learning jenkins"
+echo "it is very intresting to learn"
